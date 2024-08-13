@@ -1,0 +1,3 @@
+Welcome to the proconip-hass wiki!
+
+Feel free to add contents, ask questions (preferably by rasing an issue) or add new pages.
