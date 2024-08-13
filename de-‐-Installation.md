@@ -1,9 +1,7 @@
-# Installation
-
-## HACS
+# HACS installieren
 Falls nicht bereits geschehen, sollte zunächst [HACS (Home Assistant Community Store)](https://hacs.xyz/) installiert werden.
 
-## Installation der Integration mittels HACS
+# Integration mittels HACS installieren
 1. [Dieses Repository](https://github.com/ylabonte/proconip-hass.git) als benutzerdefiniertes Repository zu HACS hinzufügen  
    (Beim alten HACS über die Einstellungen, beim Neuen über das Kontextmenü rechts oben).
 2. In HACS nach der Integration (z.B. "procon") suchen  
